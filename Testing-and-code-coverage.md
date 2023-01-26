@@ -30,3 +30,7 @@ Además, introduciendo por terminal el comando `npx nyc report --reporter=text-s
 
 ![Coverage Summary](https://github.com/GPS-2022-Docenta/Docenta/blob/master/src/images/testing/testing_report_summary.png)
 
+Y el reporte completo de todo el código:
+
+[Complete Code Coverage Report](https://github.com/GPS-2022-Docenta/Docenta/blob/master/src/images/testing/complete_code_report.png)
+
