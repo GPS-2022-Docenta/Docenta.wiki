@@ -24,7 +24,7 @@ Para obtener un reporte del código probado y la cobertura total del test final 
 
 ![Testing Report Index](https://github.com/GPS-2022-Docenta/Docenta/blob/master/src/images/testing/testing_report_index.png)
 
-Como se puede comprobar, la cobertura total del código es de un 68.42% sobre los el código fuente encontrado en la carpeta del [**código fuente**](https://github.com/GPS-2022-Docenta/Docenta/tree/master/src).
+Como se puede comprobar, la cobertura total del código es de un 68.42% sobre los ficheros del código fuente encontrado en la carpeta del [**código fuente**](https://github.com/GPS-2022-Docenta/Docenta/tree/master/src).
 
 Además, introduciendo por terminal el comando `npx nyc report --reporter=text-summary` se obtiene el siguiente resumen de la cobertura:
 
