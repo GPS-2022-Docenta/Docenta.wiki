@@ -18,7 +18,15 @@ Tal y como se observa en la figura superior, pasan 28 de 29, donde el único que
 
 ## Cobertura de códgio (code coverage)
 
-Para obtener un reporte del código probado y la cobertura total del test final de integración mencionado previamente en la sección superior, se ha recurrido al plugin [**Code Coverage**](https://github.com/cypress-io/code-coverage) de Cypress, el cual permite realizar un informe en formato de fichero [`intex.html`](https://htmlpreview.github.io/?https://github.com/GPS-2022-Docenta/Docenta/blob/master/coverage/lcov-report/index.html), el cual puede ser abierto en un navegador externo.
+Como primer paso, ha sido necesario [instrumentar](https://docs.cypress.io/guides/tooling/code-coverage#Instrumenting-code) el código, para así poder acceder al objeto `window.__coverage__` con el fin de realizar un informe correcto de la cobertura de códgio usando el plugin que se comenta a continuación.
+
+Para obtener un reporte del código probado y la cobertura total del test final de integración mencionado previamente en la sección superior, se ha recurrido al plugin [**Code Coverage**](https://github.com/cypress-io/code-coverage) de Cypress, el cual permite realizar un informe en formato de fichero [`index.html`](https://htmlpreview.github.io/?https://github.com/GPS-2022-Docenta/Docenta/blob/master/coverage/lcov-report/index.html), el cual puede ser abierto en un navegador externo. Se ha seguido la [documentación original](https://docs.cypress.io/guides/tooling/code-coverage#E2E-code-coverage) de Cypress para llevar a cabo este procedimiento.
 
 ![Testing Report Index](https://github.com/GPS-2022-Docenta/Docenta/blob/master/src/images/testing/testing_report_index.png)
+
+Como se puede comprobar, la cobertura total del código es de un 68.42% sobre los el código fuente encontrado en la carpeta **src**.
+
+Además, introduciendo por terminal el comando `npx nyc report --reporter=text-summary` se obtiene el siguiente resumen de la cobertura:
+
+![Coverage Summary](https://github.com/GPS-2022-Docenta/Docenta/blob/master/src/images/testing/testing_report_summary.png)
 
