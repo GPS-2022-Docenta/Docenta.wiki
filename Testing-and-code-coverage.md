@@ -16,7 +16,7 @@ Donde el resultado de salida en Cypress es el siguitente:
 
 Tal y como se observa en la figura superior, pasan 28 de 29, donde el único que falla es el test sobre el [catálogo](https://github.com/GPS-2022-Docenta/Docenta/blob/master/cypress/e2e/CatalogPage.cy.js) debido a que el tiempo de respuesta (_pageLoadTimeout_) tras acceder al enlace externo del curso es demasiado alto y Cypress no procesa la respuesta correctamente a pesar de abrir el enlace externo en una nueva pestaña como se debe, ergo da por fallado el test.
 
-## Cobertura de códgio (code coverage)
+## Cobertura de código (code coverage)
 
 Como primer paso, ha sido necesario [instrumentar](https://docs.cypress.io/guides/tooling/code-coverage#Instrumenting-code) el código, para así poder acceder al objeto `window.__coverage__` con el fin de realizar un informe correcto de la cobertura de códgio usando el plugin que se comenta a continuación.
 
